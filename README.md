@@ -137,4 +137,4 @@ Dataset: *Dirty E-Commerce Data [80,000+ Products]* by oleksiimartusiuk on Kaggl
 
 ## Author
 
-YOUR_NAME · [LinkedIn](https://www.linkedin.com/in/YOUR_PROFILE) · [GitHub](https://github.com/YOUR_USERNAME)
+Alireza Kian · [LinkedIn](https://www.linkedin.com/in/alireza-kian-692472441) · [GitHub](https://github.com/Alirezakiann)
