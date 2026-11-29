@@ -1,0 +1,107 @@
+{
+  "n_files": 21,
+  "raw_rows": 82105,
+  "files_with_different_schema": 18,
+  "raw_null_pct": {
+    "goods_title_link_jump": 99.19,
+    "goods_title_link_jump_href": 99.19,
+    "rank_title": 82.21,
+    "rank_sub": 82.21,
+    "price": 0.0,
+    "discount": 33.04,
+    "selling_proposition": 33.79,
+    "goods_title_link": 0.83,
+    "source_file": 0.0,
+    "color_count": 75.95,
+    "blackfridaybelts_bg_src": 95.38,
+    "blackfridaybelts_content": 95.38,
+    "product_locatelabels_img_src": 95.59
+  },
+  "raw_duplicates": {
+    "dup_groups": 5711,
+    "extra_rows": 6226,
+    "cross_file_groups": 3126,
+    "within_file_groups": 2585
+  },
+  "title_in_both_columns": 0,
+  "dropped_columns": [
+    "blackfridaybelts_bg_src",
+    "product_locatelabels_img_src"
+  ],
+  "quarantine_rows": 15,
+  "quarantine_reasons": {
+    "missing_name": 12,
+    "missing_name_and_price": 2,
+    "price_outlier": 1
+  },
+  "quarantined_prices": [
+    888888.0,
+    6.2,
+    4.45,
+    3.8,
+    2.96,
+    2.9,
+    2.4,
+    2.31,
+    1.2,
+    0.9
+  ],
+  "dedup": {
+    "rows_before": 82090,
+    "rows_after": 73455,
+    "duplicates_removed": 8635,
+    "products_in_multiple_categories": 4382
+  },
+  "validation": [
+    {
+      "check": "product_key is unique and never null",
+      "passed": true,
+      "n_violations": 0
+    },
+    {
+      "check": "product_name is never empty",
+      "passed": true,
+      "n_violations": 0
+    },
+    {
+      "check": "price_usd is never null and > 0",
+      "passed": true,
+      "n_violations": 0
+    },
+    {
+      "check": "price_usd <= 10,000 (no placeholder/sentinel prices)",
+      "passed": true,
+      "n_violations": 0
+    },
+    {
+      "check": "0 <= discount_pct <= 100",
+      "passed": true,
+      "n_violations": 0
+    },
+    {
+      "check": "category is never empty",
+      "passed": true,
+      "n_violations": 0
+    },
+    {
+      "check": "no HTML tags / emoji left in product_name",
+      "passed": true,
+      "n_violations": 0
+    },
+    {
+      "check": "no leading/trailing whitespace in product_name",
+      "passed": true,
+      "n_violations": 0
+    },
+    {
+      "check": "source_file present and non-null",
+      "passed": true,
+      "n_violations": 0
+    }
+  ],
+  "clean_rows": 73455,
+  "pct_duplicates_removed": 10.52,
+  "pct_quarantined": 0.02,
+  "pct_clean_of_raw": 89.46,
+  "pct_duplicate_or_bad": 10.54
+}

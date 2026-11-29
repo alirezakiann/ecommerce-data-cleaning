@@ -1,0 +1,22 @@
+file,n_rows,n_cols,same_as_majority,missing_vs_majority,extra_vs_majority
+us-shein-appliances-3987.csv,3986,8,False,['color_count'],[]
+us-shein-automotive-4110.csv,4109,6,False,"['color_count', 'rank_sub', 'rank_title']",[]
+us-shein-baby_and_maternity-4433.csv,4432,7,False,"['rank_sub', 'rank_title']",[]
+us-shein-bags_and_luggage-4299.csv,4298,9,False,[],[]
+us-shein-beauty_and_health-4267.csv,4266,9,False,[],[]
+us-shein-curve-2849.csv,2848,9,True,[],[]
+us-shein-electronics-4395.csv,4394,9,False,[],[]
+us-shein-home_and_kitchen-3719.csv,3719,6,False,"['color_count', 'goods_title_link_jump', 'goods_title_link_jump_href']",[]
+us-shein-home_textile-3883.csv,3882,9,False,[],[]
+us-shein-jewelry_and_accessories-3548.csv,3547,8,False,['color_count'],[]
+us-shein-kids-4314.csv,4313,9,True,[],[]
+us-shein-mens_clothes-1891.csv,1890,7,False,"['goods_title_link_jump', 'goods_title_link_jump_href']",[]
+us-shein-office_and_school_supplies-4233.csv,4232,8,False,['color_count'],[]
+us-shein-pet_supplies-4083.csv,4082,11,False,[],"['blackfridaybelts_bg_src', 'blackfridaybelts_content']"
+us-shein-shoes-4381.csv,4380,9,True,[],[]
+us-shein-sports_and_outdoors-3853.csv,3852,11,False,[],"['blackfridaybelts_bg_src', 'blackfridaybelts_content']"
+us-shein-swimwear-3761.csv,3760,8,False,['selling_proposition'],[]
+us-shein-tools_and_home_improvement-3903.csv,3902,8,False,['color_count'],[]
+us-shein-toys_and_games-3577.csv,3576,6,False,"['color_count', 'goods_title_link_jump', 'goods_title_link_jump_href']",[]
+us-shein-underwear_and_sleepwear-4019.csv,4018,9,False,[],[]
+us-shein-womens_clothing-4620.csv,4619,8,False,"['goods_title_link_jump', 'goods_title_link_jump_href']",['product_locatelabels_img_src']

@@ -1,0 +1,7 @@
+metric,before_cleaning,after_cleaning
+rows / listings,82105.0,73455.0
+mean price (USD),22.52,11.72
+median price (USD),5.95,5.99
+max price (USD),888888.0,2399.99
+mean discount % (discounted items),22.11,22.03
+share of items with a discount %,66.96,66.84

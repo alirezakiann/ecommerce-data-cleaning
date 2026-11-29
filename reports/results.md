@@ -1,0 +1,6 @@
+- Raw rows: **82,105** across **21** files (18 files had a different schema)
+- Duplicates removed: **8,635** (10.52%); 4,382 products appear in several category files (kept once, all categories preserved)
+- Quarantined: **15** (0.02%) - reasons: {'missing_name': 12, 'missing_name_and_price': 2, 'price_outlier': 1}
+- Clean rows: **73,455** (89.46% of raw); **10.54%** of raw rows were duplicate or unusable
+- Mean price: **$22.52 -> $11.72**, max price: **$888,888.0 -> $2,399.99**
+- Median price (robust): $5.95 -> $5.99
